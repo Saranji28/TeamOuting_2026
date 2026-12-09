@@ -20,24 +20,24 @@ Answer7 = "F"
 Answer8 = "M"
 Answer9 = "C"
 
-Riddle1 = "To be updated
-"
-Riddle2 = "To be updated
-"
-Riddle3 = "To be updated
-"
-Riddle4 = "To be updated
-"
-Riddle5 = "To be updated
-"
-Riddle6 = "To be updated
-"
-Riddle7 = "To be updated
-"
-Riddle8 = "To be updated
-"
-Riddle9 = "To be updated
-"
+Riddle1 = """To be updated 
+"""
+Riddle2 = """""To be updated
+"""""
+Riddle3 = """To be updated
+"""
+Riddle4 = """To be updated
+"""
+Riddle5 = """To be updated
+"""
+Riddle6 = """To be updated
+"""
+Riddle7 = """To be updated
+"""
+Riddle8 = """To be updated
+"""
+Riddle9 = """To be updated
+"""
 
 st.title("Digital Treasure Hunt - Rigid")
 
