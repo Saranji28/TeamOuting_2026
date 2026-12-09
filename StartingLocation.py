@@ -20,7 +20,7 @@ Answer7 = "F"
 Answer8 = "M"
 Answer9 = "C"
 
-Riddle1 = "To be updated"
+Riddle1 = "To be updated \n J"
 Riddle2 = "To be updated"
 Riddle3 = "To be updated"
 Riddle4 = "To be updated"
