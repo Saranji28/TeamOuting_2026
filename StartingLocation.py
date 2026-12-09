@@ -10,7 +10,7 @@ Team7 = "Dhrishyam"
 Team8 = "3 Idiots"
 Team9 = "Dangal"
 
-Answer1 = "JR"
+Answer1 = "R"
 Answer2 = "I"
 Answer3 = "G"
 Answer4 = "I"
