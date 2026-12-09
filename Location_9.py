@@ -42,25 +42,25 @@ Riddle9 = """To be updated
 st.title("Digital Treasure Hunt - Rigid")
 
 Team_Name = st.text_input("Team Name:")
-Answer00 = st.text_input("Password:") 
+Answer10 = st.text_input("Password:") 
 if st.button("submit"):
-    if Team_Name == Team1 and Answer00 == Answer1:
+    if Team_Name == Team1 and Answer10 == Answer1:
         st.success(Riddle1)
-    elif Team_Name == Team2 and Answer00 == Answer2:
+    elif Team_Name == Team2 and Answer10 == Answer2:
         st.success(Riddle2)
-    elif Team_Name == Team3 and Answer00 == Answer3:
+    elif Team_Name == Team3 and Answer10 == Answer3:
         st.success(Riddle3)
-    elif Team_Name == Team4 and Answer00 == Answer4:
+    elif Team_Name == Team4 and Answer10 == Answer4:
         st.success(Riddle4)
-    elif Team_Name == Team5 and Answer00 == Answer5:
+    elif Team_Name == Team5 and Answer10 == Answer5:
         st.success(Riddle5)
-    elif Team_Name == Team6 and Answer00 == Answer6:
+    elif Team_Name == Team6 and Answer10 == Answer6:
         st.success(Riddle6)
-    elif Team_Name == Team7 and Answer00 == Answer7:
+    elif Team_Name == Team7 and Answer10 == Answer7:
         st.success(Riddle7)
-    elif Team_Name == Team8 and Answer00 == Answer8:
+    elif Team_Name == Team8 and Answer10 == Answer8:
         st.success(Riddle8)
-    elif Team_Name == Team9 and Answer00 == Answer9:
+    elif Team_Name == Team9 and Answer10 == Answer9:
         st.success(Riddle9)
 
     else:
