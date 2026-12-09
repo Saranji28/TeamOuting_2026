@@ -22,8 +22,8 @@ Answer9 = "C"
 
 Riddle1 = """To be updated 
 """
-Riddle2 = """""To be updated
-"""""
+Riddle2 = """To be updated
+"""
 Riddle3 = """To be updated
 """
 Riddle4 = """To be updated
