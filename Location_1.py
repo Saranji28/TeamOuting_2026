@@ -11,13 +11,13 @@ Team8 = "3IDIOTS"
 
 
 Answer1 = "PL"
-Answer2 = "PC"
-Answer3 = "PN"
-Answer4 = "PD"
-Answer5 = "PN"
-Answer6 = "PN"
-Answer7 = "PD"
-Answer8 = "PS"
+Answer2 = "SARAN"
+Answer3 = "SARAN"
+Answer4 = "SARAN"
+Answer5 = "PNOIITS"
+Answer6 = "PNSIT"
+Answer7 = "PDE"
+Answer8 = "SARAN"
 
 
 Riddle1 = """Before code, before contracts, before kingdoms, humanity discovered a way to multiply a single thought \n
@@ -28,12 +28,13 @@ Riddle3 = """The least important route, until it suddenly becomes the most impor
 G"""
 Riddle4 = """Burn the calories without any sweat, with the help of fallen sky \n
 U"""
-Riddle5 = """find the laboratory where gravity first becomes fun \n
+Riddle5 = """Congratulations!!! \n
+You successfully finished the hunt!! \n
+Solve the scrambled word puzzle and Collect your gifts from the starting point!"""
+Riddle6 = """Before code, before contracts, before kingdoms, humanity discovered a way to multiply a single thought. \n
+R"""
+Riddle7 = """Before code, before contracts, before kingdoms, humanity discovered a way to multiply a single thought. \n
 O"""
-Riddle6 = """Hundreds of journeys pause here, yet none truly end \n
-S"""
-Riddle7 = """Visitors stop here before they are free to explore \n
-E"""
 Riddle8 = """losing energy somehow produces excitement \n
 S"""
 
