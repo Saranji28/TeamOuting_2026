@@ -34,8 +34,6 @@ Riddle7 = """To be updated
 """
 Riddle8 = """To be updated
 """
-Riddle9 = """To be updated
-"""
 
 st.title("Digital Treasure Hunt - Rigid")
 
@@ -58,8 +56,6 @@ if st.button("submit"):
         st.success(Riddle7)
     elif Team_Name == Team8 and Answer44 == Answer8:
         st.success(Riddle8)
-    elif Team_Name == Team9 and Answer44 == Answer9:
-        st.success(Riddle9)
 
     else:
         st.error("Find your right QR")
