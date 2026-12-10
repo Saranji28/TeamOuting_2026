@@ -1,14 +1,13 @@
 import streamlit as st
 
-Team1 = "Bahubali"
-Team2 = "Kantara"
-Team3 = "Jailer"
-Team4 = "Vikram"
-Team5 = "Avengers"
-Team6 = "Harry Potter"
-Team7 = "Dhrishyam"
-Team8 = "3 Idiots"
-Team9 = "Dangal"
+Team1 = "BAHUBALI"
+Team2 = "KANTARA"
+Team3 = "JAILER"
+Team4 = "DANGAL"
+Team5 = "AVENGERS"
+Team6 = "HARRYPOTTER"
+Team7 = "DRISHYAM"
+Team8 = "3IDIOTS"
 
 Answer1 = "R"
 Answer2 = "I"
@@ -18,7 +17,6 @@ Answer5 = "D"
 Answer6 = "T"
 Answer7 = "F"
 Answer8 = "M"
-Answer9 = "C"
 
 Riddle1 = """To be updated 
 """
