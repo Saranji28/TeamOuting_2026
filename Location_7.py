@@ -20,11 +20,11 @@ Answer8 = "PSS"
 
 Riddle1 = """To be updated 
 """
-Riddle2 = """Burn the calories without any sweat, with the help of fallen sky
+Riddle2 = """Burn the calories without any sweat, with the help of fallen sky \n
 E"""
-Riddle3 = """Burn the calories without any sweat, with the help of fallen sky
+Riddle3 = """Burn the calories without any sweat, with the help of fallen sky \n
 A"""
-Riddle4 = """Burn the calories without any sweat, with the help of fallen sky
+Riddle4 = """Burn the calories without any sweat, with the help of fallen sky \n
 U"""
 Riddle5 = """To be updated
 """
@@ -32,7 +32,7 @@ Riddle6 = """To be updated
 """
 Riddle7 = """To be updated
 """
-Riddle8 = """Burn the calories without any sweat, with the help of fallen sky
+Riddle8 = """Burn the calories without any sweat, with the help of fallen sky \n
 A"""
 
 st.title("Digital Treasure Hunt - Rigid")
