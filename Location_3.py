@@ -9,29 +9,31 @@ Team6 = "HARRYPOTTER"
 Team7 = "DRISHYAM"
 Team8 = "3IDIOTS"
 
-Answer1 = "R"
-Answer2 = "I"
+Answer1 = "PLRO"
+Answer2 = "PC"
 Answer3 = "G"
 Answer4 = "I"
 Answer5 = "D"
-Answer6 = "T"
-Answer7 = "F"
+Answer6 = "PNSITRE"
+Answer7 = "PDEOR"
 Answer8 = "M"
 
-Riddle1 = """To be updated 
-"""
-Riddle2 = """To be updated
-"""
+Riddle1 = """I dance all day, but have no feet \n
+F"""
+Riddle2 = """I dance all day, but have no feet \n
+T"""
 Riddle3 = """To be updated
 """
 Riddle4 = """To be updated
 """
 Riddle5 = """To be updated
 """
-Riddle6 = """To be updated
-"""
-Riddle7 = """To be updated
-"""
+Riddle6 = """Congratulations!!! \n
+You successfully finished the hunt!!
+Solve the scramble word puzzle and Collect your gifts from the starting point! \n
+R"""
+Riddle7 = """I dance all day, but have no feet \n
+V"""
 Riddle8 = """To be updated
 """
 
