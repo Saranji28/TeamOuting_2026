@@ -18,21 +18,21 @@ Answer6 = "P"
 Answer7 = "P"
 Answer8 = "P"
 
-Riddle1 = """Visitors stop here before they are free to explore
+Riddle1 = """Visitors stop here before they are free to explore \n
 L"""
-Riddle2 = """There exists a battlefield without grass
+Riddle2 = """There exists a battlefield without grass \n
 C"""
-Riddle3 = """Seek the place whose residents manufacture food, medicine and shade, yet receive neither salary nor recognition
+Riddle3 = """Seek the place whose residents manufacture food, medicine and shade, yet receive neither salary nor recognition \n
 N"""
-Riddle4 = """losing energy somehow produces excitement
+Riddle4 = """losing energy somehow produces excitement \n
 D"""
-Riddle5 = """Input > Process > Output. Find the gateway to the unavoidable process
+Riddle5 = """Input > Process > Output. Find the gateway to the unavoidable process \n
 N"""
-Riddle6 = """Locate the settlement whose residents are simultaneously engineers, architects, navigators, and musicians despite lacking formal education.
+Riddle6 = """Locate the settlement whose residents are simultaneously engineers, architects, navigators, and musicians despite lacking formal education \n
 N"""
-Riddle7 = """Find the crowd that never moves, never speaks, yet grows every day
+Riddle7 = """Find the crowd that never moves, never speaks, yet grows every day \n
 D"""
-Riddle8 = """The least important route, until it suddenly becomes the most important
+Riddle8 = """The least important route, until it suddenly becomes the most important \n
 S"""
 
 st.title("Digital Treasure Hunt - Rigid")
