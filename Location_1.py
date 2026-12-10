@@ -30,7 +30,8 @@ Riddle4 = """Burn the calories without any sweat, with the help of fallen sky \n
 U"""
 Riddle5 = """Congratulations!!! \n
 You successfully finished the hunt!! \n
-Solve the scrambled word puzzle and Collect your gifts from the starting point!"""
+Solve the scrambled word puzzle and Collect your gifts from the starting point! \n
+O"""
 Riddle6 = """Before code, before contracts, before kingdoms, humanity discovered a way to multiply a single thought. \n
 R"""
 Riddle7 = """Before code, before contracts, before kingdoms, humanity discovered a way to multiply a single thought. \n
