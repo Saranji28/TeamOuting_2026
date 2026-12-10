@@ -1,42 +1,41 @@
 import streamlit as st
 
-Team1 = "Bahubali"
-Team2 = "Kantara"
-Team3 = "Jailer"
-Team4 = "Vikram"
-Team5 = "Avengers"
-Team6 = "Harry Potter"
-Team7 = "Dhrishyam"
-Team8 = "3 Idiots"
-Team9 = "Dangal"
+Team1 = "BAHUBALI"
+Team2 = "KANTARA"
+Team3 = "JAILER"
+Team4 = "DANGAL"
+Team5 = "AVENGERS"
+Team6 = "HARRYPOTTER"
+Team7 = "DRISHYAM"
+Team8 = "3IDIOTS"
 
-Answer1 = "R"
-Answer2 = "I"
-Answer3 = "G"
-Answer4 = "I"
-Answer5 = "D"
-Answer6 = "T"
-Answer7 = "F"
-Answer8 = "M"
-Answer9 = "C"
+Answer1 = "PLROFM"
+Answer2 = "PCTR"
+Answer3 = "PN"
+Answer4 = "SARAN"
+Answer5 = "SARAN"
+Answer6 = "SARAN"
+Answer7 = "PDEORVI"
+Answer8 = "SARAN"
 
-Riddle1 = """To be updated 
-"""
-Riddle2 = """To be updated
-"""
-Riddle3 = """To be updated
-"""
+Riddle1 = """The least important route, until it suddenly becomes the most important \n
+A"""
+Riddle2 = """The least important route, until it suddenly becomes the most important \n
+I"""
+Riddle3 = """The least important route, until it suddenly becomes the most important \n
+G"""
 Riddle4 = """To be updated
 """
 Riddle5 = """To be updated
 """
 Riddle6 = """To be updated
 """
-Riddle7 = """To be updated
+Riddle7 = """Congratulations!!! \n
+You successfully finished the hunt!! \n
+Solve the scramble word puzzle and Collect your gifts from the starting point! \n
+R
 """
 Riddle8 = """To be updated
-"""
-Riddle9 = """To be updated
 """
 
 st.title("Digital Treasure Hunt - Rigid")
@@ -60,8 +59,6 @@ if st.button("submit"):
         st.success(Riddle7)
     elif Team_Name == Team8 and Answer66 == Answer8:
         st.success(Riddle8)
-    elif Team_Name == Team9 and Answer66 == Answer9:
-        st.success(Riddle9)
 
     else:
         st.error("Find your right QR")
