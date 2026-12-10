@@ -1,23 +1,22 @@
 import streamlit as st
 
-Team1 = "Bahubali"
-Team2 = "Kantara"
-Team3 = "Jailer"
-Team4 = "Vikram"
-Team5 = "Avengers"
-Team6 = "Harry Potter"
-Team7 = "Dhrishyam"
-Team8 = "3 Idiots"
-Team9 = "Dangal"
+Team1 = "BAHUBALI"
+Team2 = "KANTARA"
+Team3 = "JAILER"
+Team4 = "DANGAL"
+Team5 = "AVENGERS"
+Team6 = "HARRYPOTTER"
+Team7 = "DRISHYAM"
+Team8 = "3IDIOTS"
 
 Answer1 = "R"
 Answer2 = "I"
 Answer3 = "G"
-Answer4 = "I"
-Answer5 = "D"
-Answer6 = "T"
+Answer4 = "PDUORC"
+Answer5 = "PNOI"
+Answer6 = "PN"
 Answer7 = "F"
-Answer8 = "M"
+Answer8 = "PSSAOP"
 Answer9 = "C"
 
 Riddle1 = """To be updated 
@@ -26,18 +25,16 @@ Riddle2 = """To be updated
 """
 Riddle3 = """To be updated
 """
-Riddle4 = """To be updated
-"""
-Riddle5 = """To be updated
-"""
-Riddle6 = """To be updated
-"""
+Riddle4 = """Hundreds of journeys pause here, yet none truly end \n
+E"""
+Riddle5 = """Hundreds of journeys pause here, yet none truly end \n
+I"""
+Riddle6 = """Hundreds of journeys pause here, yet none truly end \n
+S"""
 Riddle7 = """To be updated
 """
-Riddle8 = """To be updated
-"""
-Riddle9 = """To be updated
-"""
+Riddle8 = """Hundreds of journeys pause here, yet none truly end \n
+R"""
 
 st.title("Digital Treasure Hunt - Rigid")
 
@@ -60,8 +57,6 @@ if st.button("submit"):
         st.success(Riddle7)
     elif Team_Name == Team8 and Answer12 == Answer8:
         st.success(Riddle8)
-    elif Team_Name == Team9 and Answer12 == Answer9:
-        st.success(Riddle9)
 
     else:
         st.error("Find your right QR")
