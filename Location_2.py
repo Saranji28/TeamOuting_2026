@@ -10,13 +10,13 @@ Team7 = "DRISHYAM"
 Team8 = "3IDIOTS"
 
 Answer1 = "PLR"
-Answer2 = "PCT"
-Answer3 = "PNG"
-Answer4 = "PDU"
-Answer5 = "PNO"
-Answer6 = "PNS"
-Answer7 = "PDE"
-Answer8 = "PSS"
+Answer2 = "SARAN"
+Answer3 = "SARAN"
+Answer4 = "SARAN"
+Answer5 = "SARAN"
+Answer6 = "PNSITR"
+Answer7 = "PDEO"
+Answer8 = "SARAN"
 
 Riddle1 = """There exists a battlefield without grass \n
 O"""
@@ -28,10 +28,10 @@ Riddle4 = """Input > Process > Output. Find the gateway to the unavoidable proce
 O"""
 Riddle5 = """Locate the settlement whose residents are simultaneously engineers, architects, navigators, and musicians despite lacking formal education \n
 I"""
-Riddle6 = """Find the crowd that never moves, never speaks, yet grows every day \n
-I"""
-Riddle7 = """Before code, before contracts, before kingdoms, humanity discovered a way to multiply a single thought \n
-O"""
+Riddle6 = """There exists a battlefield without grass \n
+E"""
+Riddle7 = """There exists a battlefield without grass \n
+R"""
 Riddle8 = """Burn the calories without any sweat, with the help of fallen sky \n
 A"""
 
