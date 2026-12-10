@@ -1,6 +1,6 @@
 import streamlit as st
 
-Team1 = "BABUBALI"
+Team1 = "BAHUBALI"
 Team2 = "KANTARA"
 Team3 = "JAILER"
 Team4 = "DANGAL"
